@@ -38,8 +38,9 @@ export const getCourses = async (params: GetCoursesParams = {}) => {
 }
 
 // GET SINGLE SINGLE:
-export const getSingleCourseById = async (videoId: number) => {
-    const { data } = await axiosInstance.get(`/videos/${videoId}`);
+export const getSingleCourseById = async (courseId: string) => {
+    const { data } = await axiosInstance.get(`/course/${courseId}`);
+    console.log(data);
     return data;
 }
 
